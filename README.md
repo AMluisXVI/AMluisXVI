@@ -10,7 +10,7 @@ I'm a Mechatronics Engineer with a passion for software quality, specializing in
 
 - 🔭 I'm a **Bilingual Mechatronics Engineer** (Spanish & English proficiency) currently seeking a full-time **QA Engineer** or **Automation Tester** role.
 - 🌱 My recent intensive QA Engineer bootcamp at **TripleTen** sharpened my skills in test automation and quality assurance best practices.
-- 👯 I’m always open to collaborating on open-source testing projects or innovative QA solutions.
+- 👯 I'm always open to collaborating on open-source testing projects or innovative QA solutions.
 - 💬 Ask me about **Selenium, Pytest, Postman, Jira, or test strategy design**.
 - 📫 How to reach me: **amluis16@outlook.com** or connect with me on **[LinkedIn](https://www.linkedin.com/in/amluis16/)**.
 - ⚡ Fun fact: My engineering precision now helps me craft pixel-perfect test cases and robust automation scripts!
@@ -28,15 +28,43 @@ A collection of the tools and technologies I use to ensure software quality.
 | **Tools & Platforms**   | <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" /> <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" /> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /> <img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=android-studio&logoColor=white" /> |
 
 ---
-### 🚀 My Featured Projects
+### 🚀 My Portfolio — QA Engineering
 
-Here are some of the projects I've worked on that showcase my skills in Quality Assurance and Test Automation.
+Here are all the projects from my QA Engineering bootcamp at **TripleTen**, organized by type.
 
-| 🚀 **Project Name** | 📝 **Description** | 🛠️ **Technologies & Methodologies Used** |
+#### 📋 Manual Testing
+
+| 🚀 **Project Name** | 📝 **Description** | 🛠️ **Key Skills** |
 | :--- | :--- | :--- |
-| **Comprehensive QA for Urban Scooter**<br/>[➡️ View on GitHub](https://github.com/AMluisXVI/urban-scooter-qa-project) | A full-cycle manual testing project validating the functionality of the **Urban Scooter** application across its web, mobile, and API layers. Deliverables included detailed test cases, a requirements analysis mind map, SQL validation queries, and bug reports. | `Manual Testing`, `Test Case Design`, `SQL`, `Bug Reporting`, `Equivalence Partitioning`, `Boundary Value Analysis` |
-| **API Test Automation Suite for Urban Grocers**<br/>[➡️ View on GitHub](https://github.com/AMluisXVI/API-Test-Automation-Suite-for-Urban-Grocers) | An API test automation suite built to validate the **create kit** endpoint. It covers positive and negative scenarios, including data validation, boundary values, and authentication error handling, following a structured and maintainable framework. | `Python`, `Pytest`, `Requests`, `API Automation` |
-| **UI Test Automation Framework for Urban Routes**<br/>[➡️ View on GitHub](https://github.com/AMluisXVI/UI-Test-Automation-Framework-for-Urban-Routes) | A UI test automation framework built to validate the end-to-end user flow for ordering a taxi. The project implements the Page Object Model (POM) for maintainability and handles dynamic web elements using explicit waits. | `Python`, `Selenium`, `Pytest`, `Page Object Model (POM)` |
+| **[regression-testing](https://github.com/AMluisXVI/regression-testing)** | Regression testing for **Urban Routes** — cross-device smoke and regression suite. 40 checks, 1 bug. | `Checklist Design`, `Cross-browser`, `Regression Testing` |
+| **[test-design](https://github.com/AMluisXVI/test-design)** | Test design for a **carpool feature** — equivalence classes, boundary values, gray areas analysis. | `Equivalence Partitioning`, `Boundary Value Analysis`, `Gray Areas` |
+| **[cross-browser-testing](https://github.com/AMluisXVI/cross-browser-testing)** | Cross-browser testing for **Urban Routes** — Chrome 800x600 + Firefox 1920x1080. 28 bugs found. | `Cross-browser`, `Device Resolution`, `Bug Reporting` |
+| **[console-sql](https://github.com/AMluisXVI/console-sql)** | Linux server navigation, log triage via CLI, and **PostgreSQL** queries on a Chicago Taxi database. | `Linux CLI`, `SSH`, `Log Analysis`, `SQL`, `Joins` |
+
+#### 📱 Mobile Testing
+
+| 🚀 **Project Name** | 📝 **Description** | 🛠️ **Key Skills** |
+| :--- | :--- | :--- |
+| **[mobile-testing](https://github.com/AMluisXVI/mobile-testing)** | Functional testing of **Urban Lunch** (Android) — 34 checks across 5 functional groups. 4 bugs found. | `Android Studio`, `AVD`, `Mobile Testing`, `Permissions`, `UX` |
+
+#### 🌐 API Testing
+
+| 🚀 **Project Name** | 📝 **Description** | 🛠️ **Key Skills** |
+| :--- | :--- | :--- |
+| **[api-testing](https://github.com/AMluisXVI/api-testing)** | Manual API testing for **Urban Grocers** — 43 test cases across 3 REST endpoints. 25 bugs found. | `Postman`, `REST API`, `JSON`, `Equivalence Classes`, `BVA` |
+
+#### 🤖 Test Automation
+
+| 🚀 **Project Name** | 📝 **Description** | 🛠️ **Key Skills** |
+| :--- | :--- | :--- |
+| **[api-automation](https://github.com/AMluisXVI/api-automation)** | API test automation for **Urban Grocers** — validates the create kit endpoint with positive/negative scenarios and auth error handling. | `Python`, `Pytest`, `Requests`, `API Automation` |
+| **[ui-automation](https://github.com/AMluisXVI/ui-automation)** | UI test automation for **Urban Routes** — end-to-end taxi ordering flow using Page Object Model and explicit waits. | `Python`, `Selenium`, `Pytest`, `Page Object Model` |
+
+#### 🧪 Full QA Cycle
+
+| 🚀 **Project Name** | 📝 **Description** | 🛠️ **Key Skills** |
+| :--- | :--- | :--- |
+| **[full-qa-cycle](https://github.com/AMluisXVI/full-qa-cycle)** | Full-cycle QA for **Urban Scooter** — web, mobile, and API layers. Includes mind map, test cases, SQL queries, and bug reports. | `Manual Testing`, `SQL`, `Bug Reporting`, `Mind Maps`, `E2E Testing` |
 
 ---
 
