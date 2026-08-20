@@ -2,7 +2,7 @@
 
 ### Mechatronics Engineer & QA Automation Tester
 
-I'm a Mechatronics Engineer with a passion for software quality, specializing in building robust test automation frameworks. I leverage my analytical engineering background to identify, document, and prevent defects, ensuring a seamless and reliable user experience.
+I'm a Mechatronics Engineer with hands-on field experience in civil works supervision and building pathology, now applying that same rigor to software QA. I build robust test automation frameworks with a builder's eye for detail — identifying, documenting, and preventing defects before they reach users.
 
 ---
 
@@ -10,9 +10,11 @@ I'm a Mechatronics Engineer with a passion for software quality, specializing in
 
 - 🔭 I'm a **Bilingual Mechatronics Engineer** (Spanish & English proficiency) currently seeking a full-time **QA Engineer** or **Automation Tester** role.
 - 🌱 My recent intensive QA Engineer bootcamp at **TripleTen** sharpened my skills in test automation and quality assurance best practices.
+- 🏗️ Before QA, I spent time on-site supervising civil works and building pathology projects — I learned that documentation and defect-tracking are the same discipline, just a different domain.
+- 🌐 Bilingual: full professional English, native Spanish.
 - 👯 I'm always open to collaborating on open-source testing projects or innovative QA solutions.
-- 💬 Ask me about **Selenium, Pytest, Postman, Jira, or test strategy design**.
-- 📫 How to reach me: **amluis16@outlook.com** or connect with me on **[LinkedIn](https://www.linkedin.com/in/amluis16/)**.
+- 💬 Ask me about **Selenium, Pytest, Cypress, Playwright, Postman, Jira, or test strategy design**.
+- 📫 How to reach me: **amluis16@outlook.com** · **lmanco16@gmail.com** or connect with me on **[LinkedIn](https://www.linkedin.com/in/amluis16/)**.
 - ⚡ Fun fact: My engineering precision now helps me craft pixel-perfect test cases and robust automation scripts!
 
 ---
@@ -26,6 +28,7 @@ A collection of the tools and technologies I use to ensure software quality.
 | **Languages**           | <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" /> <img src="https://img.shields.io/badge/SQL-025E8C?style=for-the-badge&logo=microsoft-sql-server&logoColor=white" /> |
 | **Automation & Testing**| <img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white" /> <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" /> <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" /> <img src="https://img.shields.io/badge/API_Testing-orange?style=for-the-badge" /> |
 | **Web Development & APIs**| <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" /> <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" /> <img src="https://img.shields.io/badge/Mocha-8D6748?style=for-the-badge&logo=mocha&logoColor=white" /> <img src="https://img.shields.io/badge/Chai-A30701?style=for-the-badge&logo=chai&logoColor=white" /> <img src="https://img.shields.io/badge/freeCodeCamp-0A0A23?style=for-the-badge&logo=freecodecamp&logoColor=white" /> |
+| **Testing Tools (2026)**  | <img src="https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white" /> <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" /> <img src="https://img.shields.io/badge/JMeter-D22128?style=for-the-badge&logo=apachejmeter&logoColor=white" /> |
 | **Tools & Platforms**   | <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" /> <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" /> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /> <img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=android-studio&logoColor=white" /> |
 
 ---
@@ -80,6 +83,23 @@ Here are the 5 back-end projects I built for the freeCodeCamp **Quality Assuranc
 | **[personal-library](https://github.com/AMluisXVI/fcc-project-personal-library)** | Book library REST API with per-book comments, single-book lookup and bulk delete. **11/11 tests.** | `Node.js`, `Express`, `Mocha`, `Chai`, `REST API` |
 | **[sudoku-solver](https://github.com/AMluisXVI/fcc-project-sudoku-solver)** | Sudoku 9x9 solver using **backtracking** with placement validation and conflict detection. **26/26 tests.** | `Node.js`, `Express`, `Backtracking`, `Algorithms`, `Mocha` |
 | **[american-british-translator](https://github.com/AMluisXVI/fcc-project-american-british-translator)** | Bidirectional American ↔ British English translator — vocabulary, spelling, titles, time format, highlighted changes. **30/30 tests.** | `Node.js`, `Express`, `Regex`, `Dictionaries`, `Chai` |
+
+---
+
+### 🎓 Recent Certifications (2025–2026)
+
+- **Quality Assurance** — freeCodeCamp
+- **Software QA & Test Automation Engineering** — Coursera
+- **Playwright Power Techniques: Fast and Reliable Web Testing** — Coursera
+- **Advanced Cypress Testing** — Coursera
+- **Open-Source QA: Cypress, JMeter & xUnit Testing** — Coursera
+- **API Validation with Postman** — Coursera
+- **Introduction to Selenium** — Coursera
+- **Introduction to Automated Testing in JavaScript** — EPAM Systems
+- **QA Process Optimization: Agile & Automated Testing** — Coursera
+- **Introduction to Software Quality Assurance** — Board Infinity
+
+📄 Full list of certifications and credential IDs on my [LinkedIn](https://www.linkedin.com/in/amluis16/).
 
 ---
 
