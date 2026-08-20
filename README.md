@@ -25,6 +25,7 @@ A collection of the tools and technologies I use to ensure software quality.
 | ----------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Languages**           | <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" /> <img src="https://img.shields.io/badge/SQL-025E8C?style=for-the-badge&logo=microsoft-sql-server&logoColor=white" /> |
 | **Automation & Testing**| <img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white" /> <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" /> <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" /> <img src="https://img.shields.io/badge/API_Testing-orange?style=for-the-badge" /> |
+| **Web Development & APIs**| <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" /> <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" /> <img src="https://img.shields.io/badge/Mocha-8D6748?style=for-the-badge&logo=mocha&logoColor=white" /> <img src="https://img.shields.io/badge/Chai-A30701?style=for-the-badge&logo=chai&logoColor=white" /> <img src="https://img.shields.io/badge/freeCodeCamp-0A0A23?style=for-the-badge&logo=freecodecamp&logoColor=white" /> |
 | **Tools & Platforms**   | <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" /> <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" /> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /> <img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=android-studio&logoColor=white" /> |
 
 ---
@@ -65,6 +66,20 @@ Here are all the projects from my QA Engineering bootcamp at **TripleTen**, orga
 | 🚀 **Project Name** | 📝 **Description** | 🛠️ **Key Skills** |
 | :--- | :--- | :--- |
 | **[full-qa-cycle](https://github.com/AMluisXVI/full-qa-cycle)** | Full-cycle QA for **Urban Scooter** — web, mobile, and API layers. Includes mind map, test cases, SQL queries, and bug reports. | `Manual Testing`, `SQL`, `Bug Reporting`, `Mind Maps`, `E2E Testing` |
+
+---
+
+### 🎓 freeCodeCamp — Quality Assurance Projects
+
+Here are the 5 back-end projects I built for the freeCodeCamp **Quality Assurance** certificate. Each one passes its complete test suite (unit + functional) with **Mocha + Chai** and is hosted on GitHub.
+
+| 🚀 **Project Name** | 📝 **Description** | 🛠️ **Key Skills** |
+| :--- | :--- | :--- |
+| **[metric-imp-converter](https://github.com/AMluisXVI/fcc-project-metric-imp-converter)** | REST API that converts between imperial and metric units (`gal/L`, `lbs/kg`, `mi/km`) — fractions, plural units, plain-text errors. **21/21 tests.** | `Node.js`, `Express`, `Mocha`, `Chai`, `REST API` |
+| **[issue-tracker](https://github.com/AMluisXVI/fcc-project-issue-tracker)** | Issue-tracking REST API grouped by project with query-string filters and full CRUD. **14/14 tests.** | `Node.js`, `Express`, `Mocha`, `Chai`, `REST API` |
+| **[personal-library](https://github.com/AMluisXVI/fcc-project-personal-library)** | Book library REST API with per-book comments, single-book lookup and bulk delete. **11/11 tests.** | `Node.js`, `Express`, `Mocha`, `Chai`, `REST API` |
+| **[sudoku-solver](https://github.com/AMluisXVI/fcc-project-sudoku-solver)** | Sudoku 9x9 solver using **backtracking** with placement validation and conflict detection. **26/26 tests.** | `Node.js`, `Express`, `Backtracking`, `Algorithms`, `Mocha` |
+| **[american-british-translator](https://github.com/AMluisXVI/fcc-project-american-british-translator)** | Bidirectional American ↔ British English translator — vocabulary, spelling, titles, time format, highlighted changes. **30/30 tests.** | `Node.js`, `Express`, `Regex`, `Dictionaries`, `Chai` |
 
 ---
 
