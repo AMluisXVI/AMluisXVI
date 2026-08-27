@@ -1,36 +1,42 @@
 <div align="center">
 
-<img src="./assets/header.svg" alt="Luis Antonio Manco Urquijo" width="100%"/>
+<img src="assets/header.svg" width="100%"/>
 
-<a href="https://amluisxvi.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/PORTFOLIO-0d1117?style=flat-square&logoColor=ffffff"/><img src="https://img.shields.io/badge/PORTFOLIO-ffffff?style=flat-square&logoColor=000000" alt="Portfolio"/></picture></a>
-<a href="https://www.linkedin.com/in/amluis16/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/LINKEDIN-0d1117?style=flat-square&logo=linkedin&logoColor=ffffff"/><img src="https://img.shields.io/badge/LINKEDIN-ffffff?style=flat-square&logo=linkedin&logoColor=000000" alt="LinkedIn"/></picture></a>
-<a href="mailto:amluis16@outlook.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/EMAIL-0d1117?style=flat-square&logoColor=ffffff"/><img src="https://img.shields.io/badge/EMAIL-ffffff?style=flat-square&logoColor=000000" alt="Email"/></picture></a>
-<img src="https://komarev.com/ghpvc/?username=AMluisXVI&style=flat-square&color=39d353&label=Profile+views"/>
+<a href="mailto:amluis16@outlook.com"><img src="https://img.shields.io/badge/EMAIL-000000?style=flat-square&logo=maildotru&logoColor=39d353"/></a>
+<a href="https://www.linkedin.com/in/amluis16/"><img src="https://img.shields.io/badge/LINKEDIN-000000?style=flat-square&logo=linkedin&logoColor=58a6ff"/></a>
+<img src="https://img.shields.io/badge/CARTAGENA%2C_COLOMBIA-000000?style=flat-square&logo=googlemaps&logoColor=d2a8ff"/>
+<img src="https://komarev.com/ghpvc/?username=AMluisXVI&style=flat-square&color=0d1117&label=PROFILE+VIEWS"/>
 
 </div>
 
-<img src="./assets/s01-whoami.svg" alt="01 — whoami" width="100%"/>
+<br>
 
-<img src="./assets/whoami.svg" alt="About Luis" width="100%"/>
+<img src="assets/s01-whoami.svg" width="100%"/>
+<br><br>
+<img src="assets/whoami.svg" width="100%"/>
 
-<img src="./assets/s02-stack.svg" alt="02 — tech_stack" width="100%"/>
+<br>
 
-<img src="./assets/stack.svg" alt="Tech Stack" width="100%"/>
+<img src="assets/s02-stack.svg" width="100%"/>
+<br><br>
+<img src="assets/stack.svg" width="100%"/>
 
-<img src="./assets/s03-portfolio.svg" alt="03 — portfolio" width="100%"/>
+<br>
 
-### TripleTen — QA Engineering Bootcamp
+<img src="assets/s03-portfolio.svg" width="100%"/>
+
+<sub>QA Engineering projects from my <b>TripleTen</b> bootcamp, plus backend projects from the <b>freeCodeCamp</b> Quality Assurance certificate — all in one place.</sub>
 
 <details open>
 <summary><b>📋 Manual Testing</b></summary>
 <br>
 
-| Project | Description | Key Skills |
+| 🚀 Project | 📝 Description | 🛠️ Key Skills |
 |---|---|---|
-| **[regression-testing](https://github.com/AMluisXVI/regression-testing)** | Regression testing for **Urban Routes** — cross-device smoke and regression suite. 40 checks, 1 bug. | `Checklist Design` `Cross-browser` `Regression Testing` |
-| **[test-design](https://github.com/AMluisXVI/test-design)** | Test design for a **carpool feature** — equivalence classes, boundary values, gray areas analysis. | `Equivalence Partitioning` `Boundary Value Analysis` `Gray Areas` |
-| **[cross-browser-testing](https://github.com/AMluisXVI/cross-browser-testing)** | Cross-browser testing for **Urban Routes** — Chrome 800x600 + Firefox 1920x1080. 28 bugs found. | `Cross-browser` `Device Resolution` `Bug Reporting` |
-| **[console-sql](https://github.com/AMluisXVI/console-sql)** | Linux server navigation, log triage via CLI, and **PostgreSQL** queries on a Chicago Taxi database. | `Linux CLI` `SSH` `Log Analysis` `SQL` `Joins` |
+| **[regression-testing](https://github.com/AMluisXVI/regression-testing)** | Regression testing for **Urban Routes** — cross-device smoke and regression suite. 40 checks, 1 bug. | ![Checklist Design](https://img.shields.io/badge/Checklist_Design-ff7ac6?style=flat-square) ![Cross-browser](https://img.shields.io/badge/Cross--browser-bd93f9?style=flat-square) ![Regression Testing](https://img.shields.io/badge/Regression_Testing-39d353?style=flat-square) |
+| **[test-design](https://github.com/AMluisXVI/test-design)** | Test design for a **carpool feature** — equivalence classes, boundary values, gray areas analysis. | ![Equivalence Partitioning](https://img.shields.io/badge/Equivalence_Partitioning-58a6ff?style=flat-square) ![Boundary Value Analysis](https://img.shields.io/badge/Boundary_Value_Analysis-ffb86c?style=flat-square) ![Gray Areas](https://img.shields.io/badge/Gray_Areas-67e8f9?style=flat-square) |
+| **[cross-browser-testing](https://github.com/AMluisXVI/cross-browser-testing)** | Cross-browser testing for **Urban Routes** — Chrome 800x600 + Firefox 1920x1080. 28 bugs found. | ![Cross-browser](https://img.shields.io/badge/Cross--browser-bd93f9?style=flat-square) ![Device Resolution](https://img.shields.io/badge/Device_Resolution-67e8f9?style=flat-square) ![Bug Reporting](https://img.shields.io/badge/Bug_Reporting-ff7ac6?style=flat-square) |
+| **[console-sql](https://github.com/AMluisXVI/console-sql)** | Linux server navigation, log triage via CLI, and **PostgreSQL** queries on a Chicago Taxi database. | ![Linux CLI](https://img.shields.io/badge/Linux_CLI-4b5563?style=flat-square&logo=linux&logoColor=white) ![SSH](https://img.shields.io/badge/SSH-4b5563?style=flat-square&logo=gnubash&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-00618a?style=flat-square&logo=postgresql&logoColor=white) |
 
 </details>
 
@@ -38,9 +44,9 @@
 <summary><b>📱 Mobile Testing</b></summary>
 <br>
 
-| Project | Description | Key Skills |
+| 🚀 Project | 📝 Description | 🛠️ Key Skills |
 |---|---|---|
-| **[mobile-testing](https://github.com/AMluisXVI/mobile-testing)** | Functional testing of **Urban Lunch** (Android) — 34 checks across 5 functional groups. 4 bugs found. | `Android Studio` `AVD` `Mobile Testing` `Permissions` `UX` |
+| **[mobile-testing](https://github.com/AMluisXVI/mobile-testing)** | Functional testing of **Urban Lunch** (Android) — 34 checks across 5 functional groups. 4 bugs found. | ![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=white) ![AVD](https://img.shields.io/badge/AVD-ffb86c?style=flat-square) ![Mobile Testing](https://img.shields.io/badge/Mobile_Testing-39d353?style=flat-square) ![UX](https://img.shields.io/badge/UX-bd93f9?style=flat-square) |
 
 </details>
 
@@ -48,9 +54,9 @@
 <summary><b>🌐 API Testing</b></summary>
 <br>
 
-| Project | Description | Key Skills |
+| 🚀 Project | 📝 Description | 🛠️ Key Skills |
 |---|---|---|
-| **[api-testing](https://github.com/AMluisXVI/api-testing)** | Manual API testing for **Urban Grocers** — 43 test cases across 3 REST endpoints. 25 bugs found. | `Postman` `REST API` `JSON` `Equivalence Classes` `BVA` |
+| **[api-testing](https://github.com/AMluisXVI/api-testing)** | Manual API testing for **Urban Grocers** — 43 test cases across 3 REST endpoints. 25 bugs found. | ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) ![REST API](https://img.shields.io/badge/REST_API-ff7ac6?style=flat-square) ![JSON](https://img.shields.io/badge/JSON-bd93f9?style=flat-square) ![BVA](https://img.shields.io/badge/BVA-ffb86c?style=flat-square) |
 
 </details>
 
@@ -58,10 +64,10 @@
 <summary><b>🤖 Test Automation</b></summary>
 <br>
 
-| Project | Description | Key Skills |
+| 🚀 Project | 📝 Description | 🛠️ Key Skills |
 |---|---|---|
-| **[api-automation](https://github.com/AMluisXVI/api-automation)** | API test automation for **Urban Grocers** — validates the create kit endpoint with positive/negative scenarios and auth error handling. | `Python` `Pytest` `Requests` `API Automation` |
-| **[ui-automation](https://github.com/AMluisXVI/ui-automation)** | UI test automation for **Urban Routes** — end-to-end taxi ordering flow using Page Object Model and explicit waits. | `Python` `Selenium` `Pytest` `Page Object Model` |
+| **[api-automation](https://github.com/AMluisXVI/api-automation)** | API test automation for **Urban Grocers** — validates the create kit endpoint with positive/negative scenarios and auth error handling. | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white) ![Requests](https://img.shields.io/badge/Requests-58a6ff?style=flat-square) |
+| **[ui-automation](https://github.com/AMluisXVI/ui-automation)** | UI test automation for **Urban Routes** — end-to-end taxi ordering flow using Page Object Model and explicit waits. | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white) ![Page Object Model](https://img.shields.io/badge/Page_Object_Model-ffb86c?style=flat-square) |
 
 </details>
 
@@ -69,30 +75,39 @@
 <summary><b>🧪 Full QA Cycle</b></summary>
 <br>
 
-| Project | Description | Key Skills |
+| 🚀 Project | 📝 Description | 🛠️ Key Skills |
 |---|---|---|
-| **[full-qa-cycle](https://github.com/AMluisXVI/full-qa-cycle)** | Full-cycle QA for **Urban Scooter** — web, mobile, and API layers. Includes mind map, test cases, SQL queries, and bug reports. | `Manual Testing` `SQL` `Bug Reporting` `Mind Maps` `E2E Testing` |
+| **[full-qa-cycle](https://github.com/AMluisXVI/full-qa-cycle)** | Full-cycle QA for **Urban Scooter** — web, mobile, and API layers. Includes mind map, test cases, SQL queries, and bug reports. | ![Manual Testing](https://img.shields.io/badge/Manual_Testing-67e8f9?style=flat-square) ![SQL](https://img.shields.io/badge/SQL-00618a?style=flat-square&logo=postgresql&logoColor=white) ![Bug Reporting](https://img.shields.io/badge/Bug_Reporting-ff7ac6?style=flat-square) ![Mind Maps](https://img.shields.io/badge/Mind_Maps-67e8f9?style=flat-square) |
 
 </details>
 
-<img src="./assets/s04-freecodecamp.svg" alt="04 — freecodecamp" width="100%"/>
+<details>
+<summary><b>🎓 freeCodeCamp — Quality Assurance</b></summary>
+<br>
 
-| Project | Description | Tests | Key Skills |
+<sub>5 back-end projects for the freeCodeCamp <b>Quality Assurance</b> certificate — each passes its full test suite (unit + functional) with <b>Mocha + Chai</b>.</sub>
+<br><br>
+
+| 🚀 Project | 📝 Description | ✅ Tests | 🛠️ Key Skills |
 |---|---|:---:|---|
-| **[metric-imp-converter](https://github.com/AMluisXVI/fcc-project-metric-imp-converter)** | REST API that converts between imperial and metric units (`gal/L`, `lbs/kg`, `mi/km`) — fractions, plural units, plain-text errors. | **21/21** | `Node.js` `Express` `Mocha` `Chai` |
-| **[issue-tracker](https://github.com/AMluisXVI/fcc-project-issue-tracker)** | Issue-tracking REST API grouped by project with query-string filters and full CRUD. | **14/14** | `Node.js` `Express` `Mocha` `Chai` |
-| **[personal-library](https://github.com/AMluisXVI/fcc-project-personal-library)** | Book library REST API with per-book comments, single-book lookup and bulk delete. | **11/11** | `Node.js` `Express` `Mocha` `Chai` |
-| **[sudoku-solver](https://github.com/AMluisXVI/fcc-project-sudoku-solver)** | Sudoku 9x9 solver using **backtracking** with placement validation and conflict detection. | **26/26** | `Node.js` `Express` `Backtracking` `Algorithms` |
-| **[american-british-translator](https://github.com/AMluisXVI/fcc-project-american-british-translator)** | Bidirectional American ↔ British English translator — vocabulary, spelling, titles, time format, highlighted changes. | **30/30** | `Node.js` `Express` `Regex` `Chai` |
+| **[metric-imp-converter](https://github.com/AMluisXVI/fcc-project-metric-imp-converter)** | REST API converting imperial ↔ metric units (`gal/L`, `lbs/kg`, `mi/km`) — fractions, plural units, plain-text errors. | **21/21** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-4b5563?style=flat-square&logo=express&logoColor=white) ![Mocha](https://img.shields.io/badge/Mocha-8D6748?style=flat-square&logo=mocha&logoColor=white) ![Chai](https://img.shields.io/badge/Chai-A30701?style=flat-square&logo=chai&logoColor=white) |
+| **[issue-tracker](https://github.com/AMluisXVI/fcc-project-issue-tracker)** | Issue-tracking REST API grouped by project with query-string filters and full CRUD. | **14/14** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-4b5563?style=flat-square&logo=express&logoColor=white) ![Mocha](https://img.shields.io/badge/Mocha-8D6748?style=flat-square&logo=mocha&logoColor=white) ![Chai](https://img.shields.io/badge/Chai-A30701?style=flat-square&logo=chai&logoColor=white) |
+| **[personal-library](https://github.com/AMluisXVI/fcc-project-personal-library)** | Book library REST API with per-book comments, single-book lookup and bulk delete. | **11/11** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-4b5563?style=flat-square&logo=express&logoColor=white) ![Mocha](https://img.shields.io/badge/Mocha-8D6748?style=flat-square&logo=mocha&logoColor=white) ![Chai](https://img.shields.io/badge/Chai-A30701?style=flat-square&logo=chai&logoColor=white) |
+| **[sudoku-solver](https://github.com/AMluisXVI/fcc-project-sudoku-solver)** | Sudoku 9x9 solver using **backtracking** with placement validation and conflict detection. | **26/26** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-4b5563?style=flat-square&logo=express&logoColor=white) ![Backtracking](https://img.shields.io/badge/Backtracking-39d353?style=flat-square) ![Algorithms](https://img.shields.io/badge/Algorithms-58a6ff?style=flat-square) |
+| **[american-british-translator](https://github.com/AMluisXVI/fcc-project-american-british-translator)** | Bidirectional American ↔ British English translator — vocabulary, spelling, titles, time format, highlighted changes. | **30/30** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-4b5563?style=flat-square&logo=express&logoColor=white) ![Regex](https://img.shields.io/badge/Regex-ff7ac6?style=flat-square) ![Chai](https://img.shields.io/badge/Chai-A30701?style=flat-square&logo=chai&logoColor=white) |
 
-<img src="./assets/s05-connect.svg" alt="05 — connect" width="100%"/>
+</details>
 
-<div align="center">
+<br>
 
-<a href="https://amluisxvi.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/PORTFOLIO-0d1117?style=flat-square&logoColor=ffffff"/><img src="https://img.shields.io/badge/PORTFOLIO-ffffff?style=flat-square&logoColor=000000" alt="Portfolio"/></picture></a>
-<a href="https://linkedin.com/in/amluis16"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/LINKEDIN-0d1117?style=flat-square&logo=linkedin&logoColor=ffffff"/><img src="https://img.shields.io/badge/LINKEDIN-ffffff?style=flat-square&logo=linkedin&logoColor=000000" alt="LinkedIn"/></picture></a>
-<a href="mailto:amluis16@outlook.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/EMAIL-0d1117?style=flat-square&logoColor=ffffff"/><img src="https://img.shields.io/badge/EMAIL-ffffff?style=flat-square&logoColor=000000" alt="Email"/></picture></a>
+<img src="assets/s04-connect.svg" width="100%"/>
 
-<img src="./assets/footer.svg" alt="footer" width="100%"/>
+<div align="center"><br>
+
+<a href="https://linkedin.com/in/amluis16"><img src="https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge&logo=linkedin&logoColor=58a6ff"/></a>
+<a href="mailto:amluis16@outlook.com"><img src="https://img.shields.io/badge/EMAIL-000000?style=for-the-badge&logo=maildotru&logoColor=39d353"/></a>
+
+<br><br>
+<img src="assets/footer.svg" width="100%"/>
 
 </div>
