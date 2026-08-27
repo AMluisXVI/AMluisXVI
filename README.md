@@ -108,5 +108,6 @@ Here are the 5 back-end projects I built for the freeCodeCamp **Quality Assuranc
 You can find me on:
 
 <p align="left">
+<a href="https://amluisxvi.github.io" target="blank"><img align="center" src="https://img.shields.io/badge/Portfolio-2EAD33?style=for-the-badge&logo=googlechrome&logoColor=white" alt="portfolio" height="30" /></a>
 <a href="https://linkedin.com/in/amluis16" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="amluis16" height="30" width="40" /></a>
 </p>
