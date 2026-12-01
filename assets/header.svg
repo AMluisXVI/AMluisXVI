@@ -18,7 +18,7 @@
     <tspan fill="#8b949e">&gt;</tspan> <tspan fill="#67e8f9">Mechatronics Engineer</tspan> <tspan fill="#6b7280" font-style="italic">turned</tspan> <tspan fill="#39d353">QA Automation Tester</tspan>
   </text>
   <text x="30" y="194" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="15">
-    <tspan fill="#8b949e">&gt;</tspan> <tspan fill="#ff7ac6">Selenium</tspan><tspan fill="#8b949e"> · </tspan><tspan fill="#bd93f9">Python</tspan><tspan fill="#8b949e"> · </tspan><tspan fill="#ffb86c">Pytest</tspan><tspan fill="#8b949e"> · </tspan><tspan fill="#f1fa8c">Postman</tspan><tspan fill="#8b949e"> · </tspan><tspan fill="#58a6ff">API Testing</tspan>
+    <tspan fill="#8b949e">&gt;</tspan> <tspan fill="#ff7ac6">Selenium</tspan><tspan fill="#8b949e"> · </tspan><tspan fill="#bd93f9">Playwright</tspan><tspan fill="#8b949e"> · </tspan><tspan fill="#ffb86c">Cypress</tspan><tspan fill="#8b949e"> · </tspan><tspan fill="#f1fa8c">Postman</tspan><tspan fill="#8b949e"> · </tspan><tspan fill="#58a6ff">CI/CD</tspan>
   </text>
 
   <rect x="30" y="204" width="10" height="16" fill="#39d353">
