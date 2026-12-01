@@ -25,9 +25,22 @@
 
 <img src="assets/s03-portfolio.svg" width="100%"/>
 
-<sub>QA Engineering projects from my <b>TripleTen</b> bootcamp, plus backend projects from the <b>freeCodeCamp</b> Quality Assurance certificate — all in one place.</sub>
+<sub>Everything QA I have built, manual and automated: UI automation in <b>C#, TypeScript, JavaScript and Python</b>, API and unit testing, CI/CD pipelines, and manual test design and bug reporting. Projects from the <b>TripleTen</b> QA Engineer bootcamp, the Coursera <b>Automated Software Testing</b> track and the <b>freeCodeCamp</b> Quality Assurance certificate.</sub>
 
 <details open>
+<summary><b>⭐ Featured: UI Automation + CI/CD</b></summary>
+<br>
+
+| 🚀 Project | 📝 Description | 🛠️ Key Skills |
+|---|---|---|
+| **[automationteststore-tests](https://github.com/AMluisXVI/automationteststore-tests)** | BDD UI suite for **automationteststore.com** — registration, form validation and special offers. Runs in **Chrome and Firefox in parallel**, data-driven from JSON, Serilog logs, Page Object + Singleton/Factory patterns. Includes test plan and test report. | ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white) ![Reqnroll](https://img.shields.io/badge/Reqnroll_BDD-23D96C?style=flat-square&logo=cucumber&logoColor=white) ![xUnit](https://img.shields.io/badge/xUnit-512BD4?style=flat-square) ![Parallel](https://img.shields.io/badge/Parallel_Execution-ffb86c?style=flat-square) |
+| **[playwright-parallel-visual-cicd](https://github.com/AMluisXVI/playwright-parallel-visual-cicd)** | Playwright suite for login and welcome flows — **4 parallel workers**, **visual regression** with screenshot baselines, and a **GitHub Actions** pipeline that runs on every push/PR and publishes the HTML report. | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white) ![Visual Testing](https://img.shields.io/badge/Visual_Regression-bd93f9?style=flat-square) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) |
+| **[cypress-mini-shop](https://github.com/AMluisXVI/cypress-mini-shop)** | Cypress E2E suite for a React shop dashboard — login with fixtures, env vars and `cy.session`, **network stubbing with `cy.intercept`**, flaky-test handling and Mochawesome reports. | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Cypress](https://img.shields.io/badge/Cypress-69D3A7?style=flat-square&logo=cypress&logoColor=black) ![cy.intercept](https://img.shields.io/badge/Network_Stubbing-ff7ac6?style=flat-square) ![Mochawesome](https://img.shields.io/badge/Mochawesome-8D6748?style=flat-square) |
+| **[unit-testing-lab](https://github.com/AMluisXVI/unit-testing-lab)** | The same unit-testing exercise in **Java/JUnit 5** and **C#/NUnit**, each with its own path-filtered **GitHub Actions** pipeline. | ![Java](https://img.shields.io/badge/Java-E76F00?style=flat-square&logo=openjdk&logoColor=white) ![JUnit](https://img.shields.io/badge/JUnit_5-25A162?style=flat-square&logo=junit5&logoColor=white) ![NUnit](https://img.shields.io/badge/NUnit-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) |
+
+</details>
+
+<details>
 <summary><b>📋 Manual Testing</b></summary>
 <br>
 
@@ -61,7 +74,7 @@
 </details>
 
 <details>
-<summary><b>🤖 Test Automation</b></summary>
+<summary><b>🤖 Test Automation (Python)</b></summary>
 <br>
 
 | 🚀 Project | 📝 Description | 🛠️ Key Skills |
