@@ -30,7 +30,7 @@
 
 | 🤖 Automation suites | 🧪 Manual test cases | 🐞 Bugs reported | ⚙️ CI pipelines | 💻 Test languages |
 |:---:|:---:|:---:|:---:|:---:|
-| **7** | **165+** | **60+** | **5** | **5** |
+| **7** | **165+** | **60+** | **11** | **5** |
 | Selenium · Playwright · Cypress · pytest · JUnit · NUnit | API · regression · cross-browser · mobile | tracked in Jira with steps & evidence | GitHub Actions on every push / PR | C# · TypeScript · JavaScript · Python · Java |
 
 </div>
@@ -46,7 +46,7 @@
 | Network stubbing and flaky-test fixes | [cypress-mini-shop](https://github.com/AMluisXVI/cypress-mini-shop): `cy.intercept`, `cy.session` |
 | API testing, manual and automated | [api-testing](https://github.com/AMluisXVI/api-testing) (Postman, 43 cases) · [api-automation](https://github.com/AMluisXVI/api-automation) (pytest + requests) |
 | Unit testing | [unit-testing-lab](https://github.com/AMluisXVI/unit-testing-lab) (JUnit 5, NUnit) · freeCodeCamp projects (Mocha + Chai, 102 tests) |
-| CI/CD | GitHub Actions in [automationteststore-tests](https://github.com/AMluisXVI/automationteststore-tests), [cypress-mini-shop](https://github.com/AMluisXVI/cypress-mini-shop), [playwright-parallel-visual-cicd](https://github.com/AMluisXVI/playwright-parallel-visual-cicd) and [unit-testing-lab](https://github.com/AMluisXVI/unit-testing-lab) |
+| CI/CD | GitHub Actions in [automationteststore-tests](https://github.com/AMluisXVI/automationteststore-tests), [cypress-mini-shop](https://github.com/AMluisXVI/cypress-mini-shop), [playwright-parallel-visual-cicd](https://github.com/AMluisXVI/playwright-parallel-visual-cicd), [unit-testing-lab](https://github.com/AMluisXVI/unit-testing-lab) and all 7 freeCodeCamp repos: 11 repos with tests on every push and pull request |
 | Test design | [test-design](https://github.com/AMluisXVI/test-design): equivalence classes, boundary values, gray areas |
 | Bug reporting and end-to-end QA | [full-qa-cycle](https://github.com/AMluisXVI/full-qa-cycle) (web + mobile + API + SQL) · [cross-browser-testing](https://github.com/AMluisXVI/cross-browser-testing) (28 bugs) |
 
