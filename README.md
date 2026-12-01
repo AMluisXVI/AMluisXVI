@@ -5,6 +5,7 @@
 <a href="mailto:amluis16@outlook.com"><img src="https://img.shields.io/badge/EMAIL-000000?style=flat-square&logo=maildotru&logoColor=39d353"/></a>
 <a href="https://www.linkedin.com/in/amluis16/"><img src="https://img.shields.io/badge/LINKEDIN-000000?style=flat-square&logo=linkedin&logoColor=58a6ff"/></a>
 <img src="https://img.shields.io/badge/CARTAGENA%2C_COLOMBIA-000000?style=flat-square&logo=googlemaps&logoColor=d2a8ff"/>
+<img src="https://img.shields.io/badge/OPEN_TO_WORK-QA_Automation-000000?style=flat-square"/>
 <img src="https://komarev.com/ghpvc/?username=AMluisXVI&style=flat-square&color=0d1117&label=PROFILE+VIEWS"/>
 
 </div>
@@ -23,12 +24,40 @@
 
 <br>
 
-<img src="assets/s03-portfolio.svg" width="100%"/>
+<img src="assets/s03-highlights.svg" width="100%"/>
 
-<sub>Everything QA I have built, manual and automated: UI automation in <b>C#, TypeScript, JavaScript and Python</b>, API and unit testing, CI/CD pipelines, and manual test design and bug reporting. Projects from the <b>TripleTen</b> QA Engineer bootcamp, the Coursera <b>Automated Software Testing</b> track and the <b>freeCodeCamp</b> Quality Assurance certificate.</sub>
+<div align="center">
+
+| 🤖 Automation suites | 🧪 Manual test cases | 🐞 Bugs reported | ⚙️ CI pipelines | 💻 Test languages |
+|:---:|:---:|:---:|:---:|:---:|
+| **7** | **165+** | **60+** | **5** | **5** |
+| Selenium · Playwright · Cypress · pytest · JUnit · NUnit | API · regression · cross-browser · mobile | tracked in Jira with steps & evidence | GitHub Actions on every push / PR | C# · TypeScript · JavaScript · Python · Java |
+
+</div>
+
+**What I can do, and where to see it:**
+
+| QA skill | Proof |
+|---|---|
+| UI automation with Page Object Model | [automationteststore-tests](https://github.com/AMluisXVI/automationteststore-tests) (C# + Selenium) · [ui-automation](https://github.com/AMluisXVI/ui-automation) (Python + Selenium) · [cypress-mini-shop](https://github.com/AMluisXVI/cypress-mini-shop) |
+| BDD and data-driven tests | [automationteststore-tests](https://github.com/AMluisXVI/automationteststore-tests): Reqnroll scenarios with data from JSON |
+| Parallel and cross-browser execution | [automationteststore-tests](https://github.com/AMluisXVI/automationteststore-tests) (Chrome + Firefox) · [playwright-parallel-visual-cicd](https://github.com/AMluisXVI/playwright-parallel-visual-cicd) (4 workers) |
+| Visual regression | [playwright-parallel-visual-cicd](https://github.com/AMluisXVI/playwright-parallel-visual-cicd): screenshot baselines |
+| Network stubbing and flaky-test fixes | [cypress-mini-shop](https://github.com/AMluisXVI/cypress-mini-shop): `cy.intercept`, `cy.session` |
+| API testing, manual and automated | [api-testing](https://github.com/AMluisXVI/api-testing) (Postman, 43 cases) · [api-automation](https://github.com/AMluisXVI/api-automation) (pytest + requests) |
+| Unit testing | [unit-testing-lab](https://github.com/AMluisXVI/unit-testing-lab) (JUnit 5, NUnit) · freeCodeCamp projects (Mocha + Chai, 102 tests) |
+| CI/CD | GitHub Actions in [automationteststore-tests](https://github.com/AMluisXVI/automationteststore-tests), [cypress-mini-shop](https://github.com/AMluisXVI/cypress-mini-shop), [playwright-parallel-visual-cicd](https://github.com/AMluisXVI/playwright-parallel-visual-cicd) and [unit-testing-lab](https://github.com/AMluisXVI/unit-testing-lab) |
+| Test design | [test-design](https://github.com/AMluisXVI/test-design): equivalence classes, boundary values, gray areas |
+| Bug reporting and end-to-end QA | [full-qa-cycle](https://github.com/AMluisXVI/full-qa-cycle) (web + mobile + API + SQL) · [cross-browser-testing](https://github.com/AMluisXVI/cross-browser-testing) (28 bugs) |
+
+<br>
+
+<img src="assets/s04-portfolio.svg" width="100%"/>
+
+<sub>Projects from the <b>TripleTen</b> QA Engineer bootcamp, the Coursera <b>Automated Software Testing</b> track and the <b>freeCodeCamp</b> Quality Assurance certificate. Click a section to expand it.</sub>
 
 <details open>
-<summary><b>⭐ Featured: UI Automation + CI/CD</b></summary>
+<summary><b>⭐ UI Automation + CI/CD</b></summary>
 <br>
 
 | 🚀 Project | 📝 Description | 🛠️ Key Skills |
@@ -36,45 +65,11 @@
 | **[automationteststore-tests](https://github.com/AMluisXVI/automationteststore-tests)** | BDD UI suite for **automationteststore.com** — registration, form validation and special offers. Runs in **Chrome and Firefox in parallel**, data-driven from JSON, Serilog logs, Page Object + Singleton/Factory patterns. Includes test plan and test report. | ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white) ![Reqnroll](https://img.shields.io/badge/Reqnroll_BDD-23D96C?style=flat-square&logo=cucumber&logoColor=white) ![xUnit](https://img.shields.io/badge/xUnit-512BD4?style=flat-square) ![Parallel](https://img.shields.io/badge/Parallel_Execution-ffb86c?style=flat-square) |
 | **[playwright-parallel-visual-cicd](https://github.com/AMluisXVI/playwright-parallel-visual-cicd)** | Playwright suite for login and welcome flows — **4 parallel workers**, **visual regression** with screenshot baselines, and a **GitHub Actions** pipeline that runs on every push/PR and publishes the HTML report. | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white) ![Visual Testing](https://img.shields.io/badge/Visual_Regression-bd93f9?style=flat-square) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) |
 | **[cypress-mini-shop](https://github.com/AMluisXVI/cypress-mini-shop)** | Cypress E2E suite for a React shop dashboard — login with fixtures, env vars and `cy.session`, **network stubbing with `cy.intercept`**, flaky-test handling and Mochawesome reports. | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Cypress](https://img.shields.io/badge/Cypress-69D3A7?style=flat-square&logo=cypress&logoColor=black) ![cy.intercept](https://img.shields.io/badge/Network_Stubbing-ff7ac6?style=flat-square) ![Mochawesome](https://img.shields.io/badge/Mochawesome-8D6748?style=flat-square) |
-| **[unit-testing-lab](https://github.com/AMluisXVI/unit-testing-lab)** | The same unit-testing exercise in **Java/JUnit 5** and **C#/NUnit**, each with its own path-filtered **GitHub Actions** pipeline. | ![Java](https://img.shields.io/badge/Java-E76F00?style=flat-square&logo=openjdk&logoColor=white) ![JUnit](https://img.shields.io/badge/JUnit_5-25A162?style=flat-square&logo=junit5&logoColor=white) ![NUnit](https://img.shields.io/badge/NUnit-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) |
 
 </details>
 
-<details>
-<summary><b>📋 Manual Testing</b></summary>
-<br>
-
-| 🚀 Project | 📝 Description | 🛠️ Key Skills |
-|---|---|---|
-| **[regression-testing](https://github.com/AMluisXVI/regression-testing)** | Regression testing for **Urban Routes** — cross-device smoke and regression suite. 40 checks, 1 bug. | ![Checklist Design](https://img.shields.io/badge/Checklist_Design-ff7ac6?style=flat-square) ![Cross-browser](https://img.shields.io/badge/Cross--browser-bd93f9?style=flat-square) ![Regression Testing](https://img.shields.io/badge/Regression_Testing-39d353?style=flat-square) |
-| **[test-design](https://github.com/AMluisXVI/test-design)** | Test design for a **carpool feature** — equivalence classes, boundary values, gray areas analysis. | ![Equivalence Partitioning](https://img.shields.io/badge/Equivalence_Partitioning-58a6ff?style=flat-square) ![Boundary Value Analysis](https://img.shields.io/badge/Boundary_Value_Analysis-ffb86c?style=flat-square) ![Gray Areas](https://img.shields.io/badge/Gray_Areas-67e8f9?style=flat-square) |
-| **[cross-browser-testing](https://github.com/AMluisXVI/cross-browser-testing)** | Cross-browser testing for **Urban Routes** — Chrome 800x600 + Firefox 1920x1080. 28 bugs found. | ![Cross-browser](https://img.shields.io/badge/Cross--browser-bd93f9?style=flat-square) ![Device Resolution](https://img.shields.io/badge/Device_Resolution-67e8f9?style=flat-square) ![Bug Reporting](https://img.shields.io/badge/Bug_Reporting-ff7ac6?style=flat-square) |
-| **[console-sql](https://github.com/AMluisXVI/console-sql)** | Linux server navigation, log triage via CLI, and **PostgreSQL** queries on a Chicago Taxi database. | ![Linux CLI](https://img.shields.io/badge/Linux_CLI-4b5563?style=flat-square&logo=linux&logoColor=white) ![SSH](https://img.shields.io/badge/SSH-4b5563?style=flat-square&logo=gnubash&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-00618a?style=flat-square&logo=postgresql&logoColor=white) |
-
-</details>
-
-<details>
-<summary><b>📱 Mobile Testing</b></summary>
-<br>
-
-| 🚀 Project | 📝 Description | 🛠️ Key Skills |
-|---|---|---|
-| **[mobile-testing](https://github.com/AMluisXVI/mobile-testing)** | Functional testing of **Urban Lunch** (Android) — 34 checks across 5 functional groups. 4 bugs found. | ![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=white) ![AVD](https://img.shields.io/badge/AVD-ffb86c?style=flat-square) ![Mobile Testing](https://img.shields.io/badge/Mobile_Testing-39d353?style=flat-square) ![UX](https://img.shields.io/badge/UX-bd93f9?style=flat-square) |
-
-</details>
-
-<details>
-<summary><b>🌐 API Testing</b></summary>
-<br>
-
-| 🚀 Project | 📝 Description | 🛠️ Key Skills |
-|---|---|---|
-| **[api-testing](https://github.com/AMluisXVI/api-testing)** | Manual API testing for **Urban Grocers** — 43 test cases across 3 REST endpoints. 25 bugs found. | ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) ![REST API](https://img.shields.io/badge/REST_API-ff7ac6?style=flat-square) ![JSON](https://img.shields.io/badge/JSON-bd93f9?style=flat-square) ![BVA](https://img.shields.io/badge/BVA-ffb86c?style=flat-square) |
-
-</details>
-
-<details>
-<summary><b>🤖 Test Automation (Python)</b></summary>
+<details open>
+<summary><b>🐍 API &amp; UI Automation with Python</b></summary>
 <br>
 
 | 🚀 Project | 📝 Description | 🛠️ Key Skills |
@@ -85,20 +80,38 @@
 </details>
 
 <details>
-<summary><b>🧪 Full QA Cycle</b></summary>
+<summary><b>🧪 Unit Testing + CI</b></summary>
+<br>
+
+| 🚀 Project | 📝 Description | 🛠️ Key Skills |
+|---|---|---|
+| **[unit-testing-lab](https://github.com/AMluisXVI/unit-testing-lab)** | The same unit-testing exercise in **Java/JUnit 5** and **C#/NUnit**, each with its own path-filtered **GitHub Actions** pipeline. | ![Java](https://img.shields.io/badge/Java-E76F00?style=flat-square&logo=openjdk&logoColor=white) ![JUnit](https://img.shields.io/badge/JUnit_5-25A162?style=flat-square&logo=junit5&logoColor=white) ![NUnit](https://img.shields.io/badge/NUnit-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) |
+
+<sub>More unit and functional testing with <b>Mocha + Chai</b> in the freeCodeCamp section below.</sub>
+
+</details>
+
+<details>
+<summary><b>📋 Manual Testing: Web, Mobile &amp; API</b></summary>
 <br>
 
 | 🚀 Project | 📝 Description | 🛠️ Key Skills |
 |---|---|---|
 | **[full-qa-cycle](https://github.com/AMluisXVI/full-qa-cycle)** | Full-cycle QA for **Urban Scooter** — web, mobile, and API layers. Includes mind map, test cases, SQL queries, and bug reports. | ![Manual Testing](https://img.shields.io/badge/Manual_Testing-67e8f9?style=flat-square) ![SQL](https://img.shields.io/badge/SQL-00618a?style=flat-square&logo=postgresql&logoColor=white) ![Bug Reporting](https://img.shields.io/badge/Bug_Reporting-ff7ac6?style=flat-square) ![Mind Maps](https://img.shields.io/badge/Mind_Maps-67e8f9?style=flat-square) |
+| **[api-testing](https://github.com/AMluisXVI/api-testing)** | Manual API testing for **Urban Grocers** — 43 test cases across 3 REST endpoints. 25 bugs found. | ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) ![REST API](https://img.shields.io/badge/REST_API-ff7ac6?style=flat-square) ![JSON](https://img.shields.io/badge/JSON-bd93f9?style=flat-square) ![BVA](https://img.shields.io/badge/BVA-ffb86c?style=flat-square) |
+| **[cross-browser-testing](https://github.com/AMluisXVI/cross-browser-testing)** | Cross-browser testing for **Urban Routes** — Chrome 800x600 + Firefox 1920x1080. 28 bugs found. | ![Cross-browser](https://img.shields.io/badge/Cross--browser-bd93f9?style=flat-square) ![Device Resolution](https://img.shields.io/badge/Device_Resolution-67e8f9?style=flat-square) ![Bug Reporting](https://img.shields.io/badge/Bug_Reporting-ff7ac6?style=flat-square) |
+| **[regression-testing](https://github.com/AMluisXVI/regression-testing)** | Regression testing for **Urban Routes** — manual regression cycle in Chrome. 24 test cases across 7 functional areas, 6 bugs (4 major). | ![Checklist Design](https://img.shields.io/badge/Checklist_Design-ff7ac6?style=flat-square) ![Cross-browser](https://img.shields.io/badge/Cross--browser-bd93f9?style=flat-square) ![Regression Testing](https://img.shields.io/badge/Regression_Testing-39d353?style=flat-square) |
+| **[mobile-testing](https://github.com/AMluisXVI/mobile-testing)** | Functional testing of **Urban Lunch** (Android) — 34 checks across 5 functional groups. 4 bugs found. | ![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=white) ![AVD](https://img.shields.io/badge/AVD-ffb86c?style=flat-square) ![Mobile Testing](https://img.shields.io/badge/Mobile_Testing-39d353?style=flat-square) ![UX](https://img.shields.io/badge/UX-bd93f9?style=flat-square) |
+| **[test-design](https://github.com/AMluisXVI/test-design)** | Test design for a **carpool feature** — equivalence classes, boundary values, gray areas analysis. | ![Equivalence Partitioning](https://img.shields.io/badge/Equivalence_Partitioning-58a6ff?style=flat-square) ![Boundary Value Analysis](https://img.shields.io/badge/Boundary_Value_Analysis-ffb86c?style=flat-square) ![Gray Areas](https://img.shields.io/badge/Gray_Areas-67e8f9?style=flat-square) |
+| **[console-sql](https://github.com/AMluisXVI/console-sql)** | Linux server navigation, log triage via CLI, and **PostgreSQL** queries on a Chicago Taxi database. | ![Linux CLI](https://img.shields.io/badge/Linux_CLI-4b5563?style=flat-square&logo=linux&logoColor=white) ![SSH](https://img.shields.io/badge/SSH-4b5563?style=flat-square&logo=gnubash&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-00618a?style=flat-square&logo=postgresql&logoColor=white) |
 
 </details>
 
 <details>
-<summary><b>🎓 freeCodeCamp — Quality Assurance</b></summary>
+<summary><b>🎓 freeCodeCamp: Quality Assurance Certificate</b></summary>
 <br>
 
-<sub>5 back-end projects for the freeCodeCamp <b>Quality Assurance</b> certificate — each passes its full test suite (unit + functional) with <b>Mocha + Chai</b>.</sub>
+<sub>5 back-end projects, each passing its full test suite (unit + functional) with <b>Mocha + Chai</b>: 102 tests in total.</sub>
 <br><br>
 
 | 🚀 Project | 📝 Description | ✅ Tests | 🛠️ Key Skills |
@@ -113,7 +126,7 @@
 
 <br>
 
-<img src="assets/s04-connect.svg" width="100%"/>
+<img src="assets/s05-connect.svg" width="100%"/>
 
 <div align="center"><br>
 
